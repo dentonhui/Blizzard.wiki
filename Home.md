@@ -41,7 +41,7 @@ Main menu: play button, settings (after MVP)
 
 Game scene: camera centered on character as he/she moves around, health, temperature (maybe?), menu button, inventory button  
 
-Game menu: settings (after MVP), save, quit  
+Game menu: settings (after MVP), save, quit (scrap quit button, not recommended by apple)  
 
 Inventory: grid of items, character stats  
 
