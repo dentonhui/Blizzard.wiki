@@ -38,9 +38,13 @@ The starting area would have some basic equipment and an enemy to introduce comb
 
 #### Scenes
 Main menu: play button, settings (after MVP)
+
 Game scene: camera centered on character as he/she moves around, health, temperature (maybe?), menu button, inventory button  
+
 Game menu: settings (after MVP), save, quit  
+
 Inventory: grid of items, character stats  
+
 Town menu: Quests, stores  
   
 #### Controls/Input
