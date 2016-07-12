@@ -92,14 +92,10 @@ _finishing a playable build_
 * Work on more maps - 1 day
 
 #### Week 5
-_starting the polish_
-* Work on more maps - 4 days
-* Work on more enemies - 1 days
-
-#### Week 6
 _submitting to the App Store_
-* Work on more enemies - 1 day
-* Find more art assets/sounds - 4 days
-* Submit to app store
+* Work on more maps - 3 days
+* Work on more enemies - 1 days
+* Find more art assets/sounds - 1 day
+* Submit to app store (maybe earlier?)
 
 [Back to top ^](#)
