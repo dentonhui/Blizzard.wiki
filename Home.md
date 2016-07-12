@@ -25,10 +25,10 @@ Welcome to the Blizzard wiki!
 Survive and explore the land.
 
 #### Gameplay Mechanics
-Tap to move your character to explore. There will be items and equipment you can use to combat the enemies in the game. Killing these enemies will yield more items which you can use yourself or trade in at towns.
+Tap to move your character to explore. There will be items and equipment you can use to combat the enemies in the game. Killing these enemies will yield more items which you can use yourself or trade in at towns.  
 
 #### Level Design
-The starting area would have some basic equipment and an enemy to introduce combat.
+The starting area would have some basic equipment and an enemy to introduce combat.  
 
 [Back to top ^](#)
 
@@ -38,11 +38,11 @@ The starting area would have some basic equipment and an enemy to introduce comb
 
 #### Scenes
 Main menu: play button, settings (after MVP)
-Game scene: camera centered on character as he/she moves around, health, temperature (maybe?), menu button, inventory button
-Game menu: settings (after MVP), save, quit
-Inventory: grid of items, character stats
-Town menu: Quests, stores
-
+Game scene: camera centered on character as he/she moves around, health, temperature (maybe?), menu button, inventory button  
+Game menu: settings (after MVP), save, quit  
+Inventory: grid of items, character stats  
+Town menu: Quests, stores  
+  
 #### Controls/Input
 Tap to move, tap onto enemies to target for combat (all combat is done with ranged weapons which fire automatically)
 
