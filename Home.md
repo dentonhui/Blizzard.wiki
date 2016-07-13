@@ -72,7 +72,7 @@ Tap to move, tap onto enemies to target for combat (all combat is done with rang
 _planing your game_
 * Plan game structure/mechanics - 2 days
 * Make all menu screens - 1.5 days
-* Plan out tentative story - 0.5 days
+* Plan out tentative story - 1 day
 * Plan out initial map - 0.5 days
 
 #### Week 2
